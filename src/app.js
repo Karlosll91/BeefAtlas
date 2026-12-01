@@ -29,13 +29,13 @@
       thinking: 'Don Rafa está pensando', claudeNote: 'Respuesta generada por Claude con el catálogo de la tienda.', notFound: 'No tengo esa receta anotada.', notFoundHelp: 'Prueba con el nombre del plato, del corte o del método (asar, guisar, desmechar…).', closest: 'Lo más parecido que tengo',
       askClaude: 'Preguntarle a Don Rafa', claudeFail: 'No pude consultar ahora. Intenta de nuevo en un momento.', claudeOff: 'Para preguntas libres hace falta permitir que la página use Claude.', stop: 'Detener',
       hello: 'Bienvenido. Dime qué vas a cocinar y te digo qué corte pedir, por qué, y cómo se llama aquí.', loading: 'Afilando los cuchillos…', loadFail: 'No se pudo cargar la tienda en 3D. El resto funciona igual.',
-      zone: 'Zona', internal: 'Va por dentro: separa los cortes para verlo.', sources: 'Fuentes', approx: 'Las equivalencias son aproximadas: cada país despieza la res de forma distinta y los nombres cambian entre carnicerías. Si dudas, muestra el corte en la res.',
+      zone: 'Zona', internal: 'Va por dentro: separa los cortes para verlo.', sources: 'Fuentes', approx: 'Las equivalencias son aproximadas: cada país despieza el animal de forma distinta y los nombres cambian entre carnicerías. Si dudas, muestra el corte en el animal.',
       saver: 'Ahorro de datos', saverMsg: 'Ahorro de datos activo: la tienda 3D no se descarga sola.', load3d: 'Cargar tienda 3D', offline: 'Uso sin conexión', saved: 'guardado en este dispositivo', download: 'Descargar', install: 'Instalar app', installL: 'Aplicación', iosHint: 'En iPhone o iPad: toca Compartir y luego «Añadir a pantalla de inicio».', savedOk: 'Guardado para usar sin conexión',
       count: (n) => `${n} recetas`, speak: 'Escuchar', pageOf: 'de' },
     en: { eyebrow: 'Butcher shop', butcher: 'Don Rafa', role: 'Butcher · ask him anything', tabs: ['Butcher', 'Cut', 'Recipes', 'Translator', 'More'],
       views: { shop: 'Shop', cow: 'The cow', case: 'Display case', block: 'The cut' }, explode: 'Separate cuts', hint: 'Drag to turn · tap a cut',
       askLabel: 'What are you cooking?', askPh: 'ropa vieja, brisket, pot roast, picanha…', askBtn: 'Ask', orMethod: 'Or tell me how you will cook it', examples: 'Try',
-      settings: 'Settings', language: 'Language', where: 'Where do you buy your beef?', voice: "Butcher's voice", on: 'On', off: 'Off',
+      settings: 'Settings', language: 'Language', where: 'Where do you buy your meat?', voice: "Butcher's voice", on: 'On', off: 'Off',
       dish: 'Recipe', cut: 'Cut', method: 'Method', example: 'Example', for: 'For', ask: 'ask for', inC: 'in', recipeSays: 'The recipe from {c} calls it', alsoWork: 'These also work', howAsk: 'How to ask for it', cooking: 'Cooking',
       seeCut: 'Open the cut card', seeCase: 'See it up close', bestFor: 'The best cuts to', budget: ['All', 'Budget', 'Premium'], why: 'Why',
       aka: 'Also', props: 'What it is like', inCountries: 'What it is called in each country', inRegions: 'In Colombia, by region', regionDefault: 'Across most of the country it is sold as', goodFor: 'What it is good for', notFor: 'tap a method to see why',
@@ -44,7 +44,7 @@
       thinking: 'Don Rafa is thinking', claudeNote: 'Answer written by Claude using the shop catalogue.', notFound: 'I do not have that recipe written down.', notFoundHelp: 'Try the name of the dish, the cut, or the method (grill, stew, shred…).', closest: 'The closest I have',
       askClaude: 'Ask Don Rafa', claudeFail: 'I could not ask right now. Try again in a moment.', claudeOff: 'Free-form questions need permission for this page to use Claude.', stop: 'Stop',
       hello: 'Welcome. Tell me what you are cooking and I will tell you which cut to ask for, why, and what it is called here.', loading: 'Sharpening the knives…', loadFail: 'The 3D shop could not load. Everything else still works.',
-      zone: 'Zone', internal: 'It sits inside: separate the cuts to see it.', sources: 'Sources', approx: 'Equivalents are approximate: each country breaks the carcass down differently and names vary between butchers. When in doubt, point at the cut on the cow.',
+      zone: 'Zone', internal: 'It sits inside: separate the cuts to see it.', sources: 'Sources', approx: 'Equivalents are approximate: each country breaks the carcass down differently and names vary between butchers. When in doubt, point at the cut on the animal.',
       saver: 'Data saver', saverMsg: 'Data saver is on: the 3D shop does not download by itself.', load3d: 'Load the 3D shop', offline: 'Offline use', saved: 'saved on this device', download: 'Download', install: 'Install app', installL: 'App', iosHint: 'On iPhone or iPad: tap Share, then “Add to Home Screen”.', savedOk: 'Saved for offline use',
       count: (n) => `${n} recipes`, speak: 'Listen', pageOf: 'of' },
     pt: { eyebrow: 'Açougue', butcher: 'Don Rafa', role: 'Açougueiro · pergunte o que quiser', tabs: ['Açougueiro', 'Corte', 'Receitas', 'Tradutor', 'Mais'],
@@ -59,7 +59,7 @@
       thinking: 'Don Rafa está pensando', claudeNote: 'Resposta gerada pelo Claude com o catálogo da loja.', notFound: 'Não tenho essa receita anotada.', notFoundHelp: 'Tente o nome do prato, do corte ou do método (grelhar, ensopar, desfiar…).', closest: 'O mais parecido que tenho',
       askClaude: 'Perguntar ao Don Rafa', claudeFail: 'Não consegui consultar agora. Tente de novo daqui a pouco.', claudeOff: 'Para perguntas livres é preciso permitir que a página use o Claude.', stop: 'Parar',
       hello: 'Bem-vindo. Diga o que vai cozinhar e eu digo que corte pedir, por quê, e como se chama aqui.', loading: 'Afiando as facas…', loadFail: 'Não foi possível carregar a loja em 3D. O resto funciona igual.',
-      zone: 'Região', internal: 'Fica por dentro: separe os cortes para ver.', sources: 'Fontes', approx: 'As equivalências são aproximadas: cada país divide o boi de um jeito e os nomes mudam entre açougues. Na dúvida, mostre o corte no boi.',
+      zone: 'Região', internal: 'Fica por dentro: separe os cortes para ver.', sources: 'Fontes', approx: 'As equivalências são aproximadas: cada país divide o animal de um jeito e os nomes mudam entre açougues. Na dúvida, mostre o corte no animal.',
       saver: 'Economia de dados', saverMsg: 'Economia de dados ativa: a loja 3D não é baixada sozinha.', load3d: 'Carregar a loja 3D', offline: 'Uso sem conexão', saved: 'salvo neste aparelho', download: 'Baixar', install: 'Instalar app', installL: 'Aplicativo', iosHint: 'No iPhone ou iPad: toque em Compartilhar e depois em “Adicionar à Tela de Início”.', savedOk: 'Salvo para usar sem conexão',
       count: (n) => `${n} receitas`, speak: 'Ouvir', pageOf: 'de' }
   };
@@ -134,7 +134,8 @@
       if (!sc) continue;
       if (e.ty === 'method' && sc < 100) sc = Math.min(sc, 40);
       if (e.ty === 'term' && sc < 45) continue;
-      out.push({ e, sc: sc + e.w * 2 - Math.min(10, e.k.length / 12) });
+      const sp = e.ty === 'cut' ? BY[e.id].sp : e.ty === 'dish' ? BY[DISHES[e.id].b].sp : null;     // the animal on show ranks first
+      out.push({ e, sc: sc + e.w * 2 - Math.min(10, e.k.length / 12) + (sp === st.sp ? 6 : 0) });
     }
     out.sort((a, b) => b.sc - a.sc);
     const seen = new Set(), res = [];
@@ -465,10 +466,10 @@
     document.querySelectorAll('#views button').forEach((b) => { b.textContent = b.dataset.v === 'cow' ? tx(SPECIES[st.sp].animal) : S.views[b.dataset.v]; });
     $('#species').innerHTML = Object.keys(SPECIES).map((k) => `<button data-sp="${k}" aria-pressed="${k === st.sp}">${esc(tx(SPECIES[k].n))}</button>`).join('');
     $('#cowtools span').textContent = S.explode; $('#hint').textContent = S.hint;
-    $('#askLabel').textContent = S.askLabel; $('#q').placeholder = st.sp === 'pork' ? 'lechona, carnitas, pulled pork, tonkatsu…' : S.askPh; $('#go').textContent = S.askBtn;
+    $('#askLabel').textContent = S.askLabel; $('#q').placeholder = st.sp === 'pork' ? 'lechona, carnitas, pulled pork, tonkatsu…' : st.sp === 'chicken' ? 'ajiaco, alitas, pollo frito, karaage…' : S.askPh; $('#go').textContent = S.askBtn;
     $('#orMethod').textContent = S.orMethod; $('#exLabel').textContent = S.examples;
     $('#methods').innerHTML = Object.keys(METHODS).filter((m) => cutsNow().some((c) => c.m[m] >= 2)).map((m) => `<button class="chip" data-method="${m}">${esc(tx(METHODS[m].n))}</button>`).join('');
-    const ex = st.sp === 'pork' ? ['Lechona tolimense', 'Carolina pulled pork', 'Cochinita pibil', 'Tonkatsu', 'Porchetta', 'Chicharrón colombiano'] : st.country === 'co' ? ['Posta negra cartagenera', 'Texas smoked brisket', 'Bœuf bourguignon', 'Picanha na brasa', 'Bulgogi (불고기)', 'Milanesa'] : ['Ropa vieja', 'Texas smoked brisket', 'Bœuf bourguignon', 'Picanha na brasa', 'Bulgogi (불고기)', 'Sancocho de costilla'];
+    const ex = st.sp === 'pork' ? ['Lechona tolimense', 'Carolina pulled pork', 'Cochinita pibil', 'Tonkatsu', 'Porchetta', 'Chicharrón colombiano'] : st.sp === 'chicken' ? ['Ajiaco santafereño', 'Sancocho de gallina', 'Buffalo wings', 'Pollo a la brasa', 'Karaage', 'Coq au vin'] : st.country === 'co' ? ['Posta negra cartagenera', 'Texas smoked brisket', 'Bœuf bourguignon', 'Picanha na brasa', 'Bulgogi (불고기)', 'Milanesa'] : ['Ropa vieja', 'Texas smoked brisket', 'Bœuf bourguignon', 'Picanha na brasa', 'Bulgogi (불고기)', 'Sancocho de costilla'];
     $('#examples').innerHTML = ex.map((n) => { const d = DISHES.find((x) => x.n === n); return d ? `<button class="chip" data-dish="${d.i}">${esc(n.replace(/\s*\(.*\)/, ''))}</button>` : ''; }).join('');
     $('#settings h3').textContent = S.settings; $('#setLangL').textContent = S.language; $('#setWhereL').textContent = S.where; $('#setVoiceL').textContent = S.voice;
     $('#setLang').innerHTML = Object.keys(LANGS).map((l) => `<button data-lang="${l}" aria-pressed="${st.lang === l}">${LANGS[l]}</button>`).join('');
@@ -629,7 +630,7 @@
     if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => ({ lang: st.lang, country: st.country, tab: st.tab }));
   }
   // ---- model packs: fetched once, then kept in Cache Storage on the device (build.py fills in url and size)
-  const PACKS = /*PACKS*/{ beef: { url: 'meshes.pack', bytes: 1400000 }, pork: { url: 'meshes_pork.pack', bytes: 910000 } }/*END*/;
+  const PACKS = /*PACKS*/{ beef: { url: 'meshes.pack', bytes: 1400000 }, pork: { url: 'meshes_pork.pack', bytes: 910000 }, chicken: { url: 'meshes_chicken.pack', bytes: 980000 } }/*END*/;
   const PCACHE = 'korte-packs';
   const mb = (n) => (n / 1048576).toLocaleString(st.lang === 'en' ? 'en' : 'es', { maximumFractionDigits: 1 }) + ' MB';
   async function cachedPack(sp) { try { return window.caches ? (await (await caches.open(PCACHE)).match(PACKS[sp].url)) || null : null; } catch (e) { return null; } }

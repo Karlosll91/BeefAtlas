@@ -1,0 +1,246 @@
+# Chicken. Name|country|method|best|alternatives|es|en
+# ---------------- Colombia
+Ajiaco santafereño|CO|shred|ape|aen,apr|sopa de tres papas con guascas y pechuga desmechada|three-potato soup with guascas and shredded breast
+Sancocho de gallina|CO|soup|agl|aen,apr|sopa de gallina criolla con yuca, plátano y mazorca|hen soup with cassava, plantain and corn
+Sancocho de pollo|CO|soup|apr|aen,api|sopa de presas de pollo con yuca y plátano|chicken-piece soup with cassava and plantain
+Arroz con pollo colombiano|CO|braise|api|apr,amu,ape|arroz amarillo con pollo, verduras y cerveza|yellow rice with chicken, vegetables and beer
+Pollo sudado|CO|braise|apr|api,amu,aen|presas guisadas en hogao con papa|pieces stewed in hogao with potatoes
+Pollo asado al carbón|CO|grill|aen|apr|pollo entero adobado al carbón de asadero|whole marinated chicken over charcoal
+Pollo apanado|CO|fry|apf|afi|filete de pechuga apanado y frito|breaded, fried breast fillet
+Pechuga a la plancha|CO|sear|apf|afi|filete de pechuga a la plancha con limón|griddled breast fillet with lime
+Caldo de menudencias|CO|soup|amo|aco,acu,apa|caldo de mollejas, corazones, pescuezo y patas|broth of gizzards, hearts, necks and feet
+Changua con pollo|CO|soup|aca|acu|caldo de desayuno con huacal|breakfast broth made from the frame
+Caldo de pollo|CO|soup|aca|acu,apa,apr|caldo de huacal y patas para la mañana|morning broth from the frame and feet
+Salpicón de pollo|CO|shred|ape|apf|pechuga desmechada con verduras y mayonesa|shredded breast with vegetables and mayonnaise
+Arepa reina pepiada|VE|shred|ape|apf,aen|arepa rellena de pollo, aguacate y mayonesa|arepa filled with chicken, avocado and mayonnaise
+Empanadas de pollo|CO|shred|ape|amu|empanadas de maíz rellenas de pollo y papa|corn turnovers filled with chicken and potato
+Tamal tolimense de pollo|CO|braise|api|apr|masa de arroz y maíz con pollo, en hoja|rice-and-corn dough with chicken in leaves
+Alitas BBQ|CO|roast|aax|aal|alitas horneadas y glaseadas en salsa BBQ|oven wings with a barbecue glaze
+Chuzos de pollo|CO|skewer|amu|apf|pinchos de pollo asados en la calle|street-grilled chicken skewers
+Pollo a la naranja|CO|roast|apr|aen|pollo horneado con salsa de naranja|chicken roasted with orange sauce
+Pechuga gratinada|CO|roast|apf|ape|pechuga al horno con queso y champiñones|breast baked with cheese and mushrooms
+Mollejas guisadas|CO|braise|amo||mollejas en hogao con papa|gizzards stewed in hogao with potatoes
+Hígados encebollados|CO|sear|ahi||hígados salteados con cebolla y tomate|livers sautéed with onion and tomato
+Patas de pollo guisadas|CO|braise|apa|acu|patas en salsa criolla|chicken feet in a creole sauce
+Pollo en salsa de champiñones|CO|braise|amu|apf|contramuslo en crema de champiñones|thighs in a creamy mushroom sauce
+Lasaña de pollo|CO|shred|ape|apf|lasaña con pollo desmechado y salsa blanca|lasagne with shredded chicken and white sauce
+Crema de pollo|CO|soup|ape|aca|sopa cremosa de pechuga y verduras|creamy soup of breast and vegetables
+Sopa de pastas con pollo|CO|soup|api|aca,acu|caldo con pasta y presas|broth with pasta and chicken pieces
+Pollo frito costeño|CO|crisp|api|apr,aal|presas adobadas con ajo y fritas|garlic-marinated pieces, deep-fried
+Arroz atollado de pollo|CO|braise|amu|api|arroz meloso con pollo y longaniza|soupy rice with chicken and sausage
+Pollo a la cerveza|CO|braise|apr|amu|pollo guisado en cerveza y panela|chicken braised in beer and panela
+Picada de pollo|CO|grill|amu|aco,amo|trozos de pollo asado con papa criolla|chunks of grilled chicken with small yellow potatoes
+Pollo relleno navideño|CO|roll|aen||pollo entero relleno de arroz y ciruelas|whole chicken stuffed with rice and prunes
+# ---------------- México
+Pollo en mole poblano|MX|braise|apr|amu,agl,api|presas en mole de chiles, chocolate y especias|chicken in a sauce of chiles, chocolate and spices
+Tinga de pollo|MX|shred|ape|amu,apf|pollo deshebrado en chipotle y cebolla|shredded chicken in chipotle and onion
+Caldo de pollo mexicano|MX|soup|apr|aen,aca|caldo con presas, arroz y verduras|broth with pieces, rice and vegetables
+Pozole verde de pollo|MX|soup|ape|apr|pozole de pepita y tomate verde con pollo|hominy soup with pumpkin seed, tomatillo and chicken
+Enchiladas verdes de pollo|MX|shred|ape|apf|tortillas rellenas de pollo en salsa verde|tortillas filled with chicken in green sauce
+Enchiladas suizas|MX|shred|ape||enchiladas de pollo con crema y queso gratinado|chicken enchiladas with cream and melted cheese
+Chilaquiles con pollo|MX|shred|ape|apf|totopos en salsa con pollo deshebrado|tortilla chips in sauce with shredded chicken
+Pollo asado estilo Sinaloa|MX|grill|aen|apr|pollo abierto adobado con naranja y achiote|butterflied chicken in orange and achiote
+Flautas de pollo|MX|shred|ape|amu|tacos enrollados y fritos rellenos de pollo|rolled, fried tacos filled with chicken
+Pollo pibil|MX|braise|apr|amu|pollo en achiote envuelto en hoja de plátano|chicken in achiote wrapped in banana leaf
+Tacos de pollo al pastor|MX|skewer|amu|apf|contramuslo adobado al trompo|adobo-marinated thighs on the spit
+Pechuga a la mostaza|MX|sear|apf||pechuga en salsa de crema y mostaza|breast in a cream and mustard sauce
+Milanesa de pollo|MX|fry|apf|afi|pechuga aplanada, empanizada y frita|pounded, breaded and fried breast
+Pollo con mole verde|MX|braise|amu|apr|pollo en mole de pepita y hierbas|chicken in a pumpkin-seed and herb mole
+Sopa de lima|MX|soup|ape|apr|caldo yucateco de pollo con lima agria|Yucatán chicken broth with sour lime
+Tamales de pollo en salsa verde|MX|shred|ape|amu|tamales de masa rellenos de pollo|corn-dough tamales filled with chicken
+Higaditos a la mexicana|MX|sear|ahi||higaditos con jitomate, cebolla y chile|livers with tomato, onion and chile
+Patitas de pollo en escabeche|MX|braise|apa||patas cocidas en vinagre con verduras|feet cooked in vinegar with vegetables
+Alitas adobadas|MX|roast|aax|aal|alitas en adobo de chiles secos al horno|wings roasted in a dried-chile adobo
+# ---------------- Argentina · Uruguay · Chile
+Milanesa de pollo a la napolitana|AR|fry|apf||suprema empanada con jamón, salsa y queso|breaded breast with ham, tomato sauce and cheese
+Suprema Maryland|AR|fry|apf||suprema rebozada con banana y choclo frito|breaded breast with fried banana and corn fritters
+Pollo al disco|AR|braise|apr|amu,api|pollo con verduras en el disco de arado|chicken and vegetables in a plough-disc pan
+Pollo a la parrilla con chimichurri|AR|grill|aen|apr|pollo abierto a la parrilla|butterflied chicken on the parrilla
+Pata y muslo al horno con papas|AR|roast|apr|api|cuarto trasero al horno con papas y limón|roast leg quarters with potatoes and lemon
+Pollo al verdeo|AR|braise|amu|apf|pollo en crema de cebolla de verdeo|chicken in a spring-onion cream sauce
+Pollo a la portuguesa|AR|braise|apr|api|pollo con tomate, pimiento y cebolla|chicken with tomato, peppers and onion
+Cazuela de ave|CL|soup|apr|agl,api|caldo con presa, papa, zapallo y choclo|broth with a piece of chicken, potato, squash and corn
+Pastel de choclo con pollo|CL|braise|amu|ape|pino y pollo bajo pasta de choclo gratinada|meat and chicken under a baked sweetcorn crust
+Pollo arvejado|CL|braise|api|amu|pollo guisado con arvejas y zanahoria|chicken stewed with peas and carrots
+Anticuchos de corazón de pollo|CL|skewer|aco||corazones ensartados y asados|skewered, grilled hearts
+Ajiaco chileno de pollo|CL|soup|ape|apr|sopa de papas con pollo desmechado|potato soup with shredded chicken
+# ---------------- Perú · Ecuador · Bolivia
+Pollo a la brasa|PE|grill|aen|apr|pollo marinado asado en horno giratorio de leña|marinated chicken spit-roasted over wood
+Ají de gallina|PE|shred|agl|ape,aen|gallina deshilachada en crema de ají amarillo|shredded hen in a yellow-chile cream
+Arroz con pollo peruano|PE|braise|api|apr|arroz verde con culantro y pollo|green coriander rice with chicken
+Aguadito de pollo|PE|soup|apr|api,amu|sopa espesa de arroz y culantro con pollo|thick rice and coriander soup with chicken
+Causa limeña de pollo|PE|shred|ape|apf|papa amarilla prensada rellena de pollo|pressed yellow-potato layers filled with chicken
+Pollo saltado|PE|stirfry|apf|amu|tiras de pollo salteadas con tomate y papas fritas|chicken strips stir-fried with tomato and chips
+Caldo de gallina peruano|PE|soup|agl|aen|caldo de gallina con fideos y huevo|hen broth with noodles and egg
+Seco de pollo|EC|braise|amu|apr|pollo guisado en cerveza y naranjilla|chicken stewed in beer and naranjilla
+Caldo de patas de pollo|EC|soup|apa|acu|caldo espeso de patas con mote|thick broth of chicken feet with hominy
+Sopa de maní con pollo|BO|soup|api|apr|sopa de maní tostado con pollo y papas|roasted-peanut soup with chicken and potatoes
+Pique macho de pollo|BO|stirfry|amu|apf|trozos de pollo salteados con salchicha y papas|chunks of chicken stir-fried with sausage and fries
+# ---------------- Venezuela · Caribe · Centroamérica
+Pollo guisado venezolano|VE|braise|apr|api|pollo en salsa de tomate con papas|chicken in tomato sauce with potatoes
+Hervido de gallina|VE|soup|agl|aen|sopa de gallina con verduras y ocumo|hen soup with root vegetables
+Pollo en brasa venezolano|VE|grill|aen||pollo entero en asador giratorio|whole spit-roasted chicken
+Arroz con pollo cubano|CU|braise|amu|api,apr|arroz amarillo con pollo, cerveza y pimientos|yellow rice with chicken, beer and peppers
+Fricasé de pollo|CU|braise|apr|amu|pollo guisado con papas, aceitunas y alcaparras|chicken stewed with potatoes, olives and capers
+Chicharrón de pollo|DO|crisp|amu|api,aax|trozos de pollo adobados y fritos|marinated chunks of chicken, deep-fried
+Sancocho dominicano de pollo|DO|soup|aen|apr|sancocho de siete carnes con pollo|seven-meat stew with chicken
+Asopao de pollo|PR|soup|api|apr|arroz caldoso con pollo y sofrito|soupy rice with chicken and sofrito
+Pollo guisado puertorriqueño|PR|braise|apr|api|pollo con papas en sofrito y sazón|chicken with potatoes in sofrito
+Jerk chicken|JM|grill|apr|amu,aen|pollo adobado con pimienta de Jamaica y habanero, al humo|chicken rubbed with allspice and Scotch bonnet, smoked
+Brown stew chicken|JM|braise|apr|api|pollo dorado y guisado en salsa oscura|browned chicken stewed in a dark sauce
+Curry chicken caribeño|TT|braise|amu|apr|curry de pollo con papa|chicken curry with potato
+Pepián de pollo|GT|braise|apr|amu|pollo en salsa de semillas y chiles tostados|chicken in a sauce of toasted seeds and chiles
+Gallo en chicha|SV|braise|agl|apr|gallina guisada en chicha de maíz|hen stewed in fermented corn drink
+Sopa de gallina india|NI|soup|agl||sopa de gallina criolla con masa|free-range hen soup with corn dumplings
+Arroz con pollo panameño|PA|braise|api|amu|arroz con pollo y achiote|rice with chicken and annatto
+# ---------------- Brasil
+Galinhada|BR|braise|agl|api,apr|arroz com galinha caipira e açafrão-da-terra|rice with free-range hen and turmeric
+Frango com quiabo|BR|braise|apr|api|frango ensopado com quiabo, de Minas|Minas chicken stewed with okra
+Canja de galinha|BR|soup|agl|aen|caldo de galinha com arroz|hen broth with rice
+Coxinha|BR|shred|ape|apf|massa recheada de frango desfiado e frita|fried dough drops filled with shredded chicken
+Frango à passarinho|BR|crisp|aax|aal,amu|pedaços pequenos fritos com alho|small pieces fried with garlic
+Coraçãozinho de frango|BR|skewer|aco||corações no espeto do churrasco|hearts on the churrasco skewer
+Frango assado de padaria|BR|grill|aen||frango no espeto giratório|chicken on the rotisserie
+Xinxim de galinha|BR|braise|amu|api|frango com camarão seco, amendoim e dendê|chicken with dried shrimp, peanut and palm oil
+Frango ao molho pardo|BR|braise|agl|apr|galinha caipira cozida no próprio sangue|free-range hen cooked in its blood
+Moela ao molho|BR|braise|amo||moelas cozidas em molho de tomate|gizzards stewed in tomato sauce
+Frango xadrez|BR|stirfry|apf|amu|cubos de frango com pimentão e amendoim|chicken cubes with peppers and peanuts
+Salpicão de frango|BR|shred|ape|apf|frango desfiado com legumes e batata palha|shredded chicken with vegetables and potato sticks
+Sobrecoxa na airfryer|BR|roast|amu|api|sobrecoxa temperada assada|seasoned thighs, roasted
+# ---------------- España · Portugal
+Pollo al ajillo|ES|braise|amu|apr,aax|pollo frito y terminado con ajo y vino blanco|chicken fried and finished with garlic and white wine
+Pollo en pepitoria|ES|braise|agl|apr|gallina en salsa de almendra y yema|hen in an almond and egg-yolk sauce
+Pollo al chilindrón|ES|braise|apr|amu|pollo con pimientos, tomate y jamón|chicken with peppers, tomato and ham
+Arroz con pollo y conejo|ES|braise|api|amu|arroz seco con pollo y conejo|dry rice with chicken and rabbit
+Paella valenciana|ES|braise|amu|api,apr|arroz con pollo, conejo y garrofón|rice with chicken, rabbit and butter beans
+Pollo asado al limón|ES|roast|aen|apr|pollo entero al horno con limón y tomillo|whole chicken roasted with lemon and thyme
+Croquetas de pollo|ES|shred|ape|aen|croquetas de bechamel con pollo|béchamel croquettes with chicken
+Pechugas Villeroy|ES|fry|apf|ape|pechugas cubiertas de bechamel y rebozadas|breasts coated in béchamel and breaded
+Higaditos al jerez|ES|sear|ahi||higaditos salteados con vino de Jerez|livers sautéed with sherry
+Mollejas de pollo al ajillo|ES|braise|amo||mollejas con ajo y guindilla|gizzards with garlic and chilli
+Caldo gallego de gallina|ES|soup|agl|aca|caldo de gallina con grelos|hen broth with turnip greens
+Frango piri-piri|PT|grill|aen|apr|frango aberto grelhado com malagueta|butterflied chicken grilled with chilli
+Cabidela de galinha|PT|braise|agl|apr|galinha em molho de sangue com arroz|hen in a blood sauce with rice
+Canja portuguesa|PT|soup|agl|aen|caldo de galinha com massinhas e hortelã|hen broth with small pasta and mint
+# ---------------- Estados Unidos · Canadá · Reino Unido · Irlanda
+Southern fried chicken|US|crisp|api|apr,amu,aal|presas en suero de leche, enharinadas y fritas|buttermilk-soaked pieces, floured and fried
+Buffalo wings|US|crisp|aax|aal|alitas fritas en salsa picante con mantequilla|fried wings in a hot sauce with butter
+Smoked wings|US|smoke|aax|aal|alitas ahumadas y terminadas a fuego alto|wings smoked then crisped over high heat
+Chicken and dumplings|US|soup|aen|apr,agl|caldo espeso de pollo con bolitas de masa|thick chicken stew with dumplings
+Chicken noodle soup|US|soup|aca|aen,apr|sopa de caldo de pollo con fideos|chicken broth with noodles
+Chicken pot pie|US|shred|aen|ape|pastel de pollo en salsa cremosa|chicken in a creamy sauce under pastry
+Beer-can chicken|US|smoke|aen||pollo entero ahumado sobre una lata de cerveza|whole chicken smoked over a beer can
+BBQ chicken thighs|US|smoke|amu|api|contramuslos ahumados con salsa BBQ|smoked thighs with barbecue sauce
+Chicken tenders|US|fry|afi|apf|filetitos apanados y fritos|breaded, fried tenderloins
+Nashville hot chicken|US|crisp|amu|api,afi|pollo frito bañado en aceite de cayena|fried chicken brushed with cayenne oil
+Chicken-fried chicken|US|fry|apf||pechuga aplanada, frita y con gravy|pounded breast, fried and served with gravy
+Chicken Caesar salad|US|grill|apf|afi|pechuga a la parrilla sobre lechuga y aderezo César|grilled breast on lettuce with Caesar dressing
+Chicken parmesan|US|fry|apf||pechuga apanada con salsa y queso gratinado|breaded breast with tomato sauce and melted cheese
+Fried gizzards|US|crisp|amo||mollejas cocidas, enharinadas y fritas|braised gizzards, floured and fried
+Chopped liver|US|grind|ahi||hígados con cebolla y huevo, picados|livers chopped with onion and egg
+Chicken and waffles|US|crisp|api|amu|pollo frito sobre waffles con miel de maple|fried chicken on waffles with maple syrup
+Butter chicken poutine|CA|braise|amu||papas con queso y pollo en salsa de mantequilla|fries with cheese curds and butter chicken
+Sunday roast chicken|UK|roast|aen||pollo asado con papas, relleno y gravy|roast chicken with potatoes, stuffing and gravy
+Coronation chicken|UK|shred|ape|aen|pollo frío en salsa de curry y mayonesa|cold chicken in a curry mayonnaise
+Chicken tikka masala|UK|skewer|amu|apf|trozos asados en salsa cremosa de tomate y especias|grilled chunks in a creamy spiced tomato sauce
+Cock-a-leekie|UK|soup|agl|aen|sopa escocesa de gallina y puerro|Scottish hen and leek soup
+Chicken and leek pie|IE|shred|amu|ape|pastel de pollo y puerro|chicken and leek pie
+# ---------------- Francia · Italia · Europa
+Coq au vin|FR|braise|agl|apr,amu|gallo o gallina guisado en vino tinto|rooster or hen braised in red wine
+Poule au pot|FR|soup|agl|aen|gallina rellena hervida con verduras|stuffed hen poached with vegetables
+Poulet rôti|FR|roast|aen||pollo entero asado con mantequilla|whole chicken roasted with butter
+Poulet basquaise|FR|braise|apr|amu|pollo con pimientos y tomate|chicken with peppers and tomato
+Fricassée de volaille|FR|braise|apr|amu|pollo en salsa blanca de crema|chicken in a white cream sauce
+Pâté de foies de volaille|FR|grind|ahi||paté de hígado de pollo con mantequilla|chicken-liver pâté with butter
+Salade landaise|FR|braise|amo|ahi|ensalada con mollejas confitadas|salad with confit gizzards
+Suprême de volaille|FR|roast|ape|apf|pechuga con su hueso del ala, dorada|breast with the wing bone, pan-roasted
+Pollo alla cacciatora|IT|braise|apr|api,amu|pollo guisado con tomate, romero y aceitunas|chicken stewed with tomato, rosemary and olives
+Pollo alla diavola|IT|grill|aen||pollo abierto aplastado a la parrilla con pimienta|flattened chicken grilled with black pepper
+Brodo di gallina|IT|soup|agl|aca|caldo de gallina para tortellini|hen broth for tortellini
+Cotoletta di pollo|IT|fry|apf||pechuga empanizada y frita en mantequilla|breast breaded and fried in butter
+Saltimbocca di pollo|IT|sear|apf||pechuga con jamón y salvia|breast with prosciutto and sage
+Fegatini alla veneziana|IT|sear|ahi||hígados con cebolla dulce|livers with sweet onion
+Crostini toscani|IT|grind|ahi||paté de higaditos sobre pan tostado|chicken-liver pâté on toast
+Paprikás csirke|HU|braise|amu|apr|pollo en salsa de pimentón y crema agria|chicken in a paprika and sour-cream sauce
+Chicken Kiev|UA|roll|apf||pechuga enrollada sobre mantequilla de hierbas, frita|breast rolled around herb butter, fried
+Rosół|PL|soup|agl|aen,aca|caldo claro de gallina con fideos|clear hen broth with noodles
+Wiener Backhendl|AT|crisp|api|amu,apr|presas apanadas y fritas al estilo vienés|Viennese breaded fried chicken
+Chicken satsivi|GE|shred|aen|agl|pollo frío en salsa de nueces|cold chicken in a walnut sauce
+Kotopoulo lemonato|GR|roast|apr|aen|pollo al horno con limón, orégano y papas|chicken roasted with lemon, oregano and potatoes
+# ---------------- Medio Oriente · África
+Shawarma de pollo|LB|grill|amu|apf|contramuslo especiado asado en trompo|spiced thighs roasted on a vertical spit
+Shish tawook|LB|skewer|apf|amu|pinchos de pechuga en yogur y ajo|breast skewers in yogurt and garlic
+Tavuk şiş|TR|skewer|amu|apf|pinchos de pollo especiado|spiced chicken skewers
+Tavuk göğsü|TR|shred|apf||postre de leche con pechuga deshilachada|milk pudding with shredded chicken breast
+Musakhan|PS|roast|apr|aen|pollo asado con sumac y cebolla sobre pan|roast chicken with sumac and onion on flatbread
+Maqluba de pollo|JO|braise|api|apr|arroz con pollo y berenjena, volteado|upside-down rice with chicken and aubergine
+Joojeh kabab|IR|skewer|amu|apf|pinchos de pollo en azafrán y limón|saffron and lemon chicken kebabs
+Tajine de pollo con limón|MA|braise|apr|amu|pollo con limón confitado y aceitunas|chicken with preserved lemon and olives
+Pastilla de pollo|MA|shred|agl|amu|pastel hojaldrado de pollo, almendra y canela|flaky pie of chicken, almond and cinnamon
+Doro wat|ET|braise|apr|api|pollo en salsa de berbere con huevo duro|chicken in berbere sauce with boiled egg
+Chicken yassa|SN|braise|apr|amu|pollo en salsa de cebolla y limón|chicken in an onion and lemon sauce
+Suya de pollo|NG|skewer|amu||pinchos con especia de maní|skewers with a peanut spice rub
+Peri-peri chicken|ZA|grill|apr|aen|pollo a la brasa con salsa picante de ají|chicken grilled with a hot chilli sauce
+# ---------------- Asia
+Butter chicken|IN|braise|amu|apf|pollo tandoori en salsa de mantequilla y tomate|tandoori chicken in a butter and tomato sauce
+Tandoori chicken|IN|roast|apr|amu,api|pollo en yogur y especias al horno de barro|chicken in yogurt and spices from the clay oven
+Chicken biryani|IN|braise|amu|api|arroz especiado en capas con pollo|layered spiced rice with chicken
+Chicken 65|IN|crisp|amu|afi|trozos de pollo fritos con chile y curry|chunks of chicken fried with chilli and curry leaves
+Chicken karahi|PK|braise|amu|api|pollo con tomate, jengibre y chile en karahi|chicken with tomato, ginger and chilli in a karahi
+Chicken tikka|PK|skewer|amu|apf|trozos marinados en yogur asados|yogurt-marinated chunks, grilled
+Kung pao chicken|CN|stirfry|amu|apf|pollo salteado con maní y chile seco|chicken stir-fried with peanuts and dried chillies
+Hainanese chicken rice|MY|soup|aen|apr|pollo pochado con arroz cocido en su caldo|poached chicken with rice cooked in its stock
+Pollo agridulce|CN|crisp|amu|apf|trozos fritos en salsa agridulce|fried chunks in sweet-and-sour sauce
+Orange chicken|US|crisp|amu|apf|trozos fritos en salsa de naranja|fried pieces in orange sauce
+Fung zao|HK|braise|apa||patas fritas y guisadas en frijol negro|feet fried then braised in black-bean sauce
+Saliva chicken|CN|shred|apr|aen|pollo frío en aceite de chile de Sichuan|cold chicken in Sichuan chilli oil
+Three-cup chicken|TW|braise|amu|api|pollo en salsa de soya, ajonjolí y vino de arroz|chicken in soy, sesame oil and rice wine
+Karaage|JP|crisp|amu|afi|contramuslo marinado y frito|marinated thigh, deep-fried
+Yakitori|JP|skewer|amu|aco,ahi,amo|pinchos de pollo a la brasa|chicken skewers over charcoal
+Tsukune|JP|grind|amd|amu|albóndigas de pollo en pincho glaseadas|glazed chicken meatballs on skewers
+Oyakodon|JP|braise|amu|apf|pollo y huevo cocidos en caldo sobre arroz|chicken and egg simmered in broth over rice
+Chicken katsu|JP|fry|apf|amu|filete de pollo en panko frito|panko-crumbed fried chicken
+Tebasaki|JP|crisp|aax|aal|alitas fritas glaseadas de Nagoya|Nagoya-style glazed fried wings
+Yakiniku de pollo|JP|grill|amu|aco|pollo a la parrilla de mesa|chicken on the table grill
+Pollo frito coreano|KR|crisp|aax|amu,api|pollo frito dos veces con glaseado picante|twice-fried chicken with a spicy glaze
+Samgyetang|KR|soup|aen|agl|pollito relleno de arroz en caldo de ginseng|small chicken stuffed with rice in ginseng broth
+Dakgalbi|KR|stirfry|amu||pollo salteado en gochujang con col|chicken stir-fried in gochujang with cabbage
+Dakdoritang|KR|braise|apr|api|pollo guisado picante con papa|spicy braised chicken with potatoes
+Dak-kkochi|KR|skewer|amu||pinchos de pollo callejeros|street chicken skewers
+Pho ga|VN|soup|aca|aen,ape|sopa de fideos con caldo de pollo|noodle soup in chicken broth
+Ga kho gung|VN|braise|amu||pollo caramelizado con jengibre|caramelised chicken with ginger
+Pad kra pao gai|TH|stirfry|amu|amd|pollo salteado con albahaca santa|chicken stir-fried with holy basil
+Gai yang|TH|grill|apr|aen|pollo marinado a la parrilla|marinated grilled chicken
+Tom kha gai|TH|soup|apr|amu,apf|sopa de coco, galanga y pollo|coconut, galangal and chicken soup
+Green curry de pollo|TH|braise|amu|apf|curry verde con leche de coco|green curry with coconut milk
+Larb gai|LA|grind|amd|amu|ensalada de pollo picado con hierbas y lima|minced chicken salad with herbs and lime
+Satay ayam|ID|skewer|amu|apf|pinchos con salsa de maní|skewers with peanut sauce
+Ayam goreng|ID|crisp|api|apr,amu|pollo cocido en especias y frito|chicken simmered in spices then fried
+Soto ayam|ID|soup|ape|aca|sopa amarilla de pollo con cúrcuma|yellow turmeric chicken soup
+Opor ayam|ID|braise|apr|api|pollo en leche de coco especiada|chicken in spiced coconut milk
+Chicken adobo|PH|braise|amu|api,apr|pollo en vinagre, soya, ajo y laurel|chicken in vinegar, soy, garlic and bay leaf
+Chicken inasal|PH|grill|apr|amu|pollo a la parrilla con achiote y limón|grilled chicken with annatto and calamansi
+Tinola|PH|soup|api|apr|caldo de pollo con jengibre y papaya verde|chicken broth with ginger and green papaya
+Chicken skin chicharon|PH|crisp|acu|aal|piel y pescuezo fritos|fried skin and necks
+Isaw de pollo|PH|grill|amo|aco|menudencias en pincho a la brasa|grilled giblet skewers
+Momo de pollo|NP|grind|amd||empanadillas al vapor de pollo|steamed chicken dumplings
+# ---------------- Oceanía
+Chicken parmigiana|AU|fry|apf||pechuga apanada con salsa y queso, de pub|pub-style breaded breast with sauce and cheese
+Chicken sosaties|ZA|skewer|amu|apf|pinchos con albaricoque y curry suave|skewers with apricot and mild curry
+# ---------------- General
+Pollo al horno con papas|INT|roast|apr|api,aen|presas al horno sobre papas|chicken pieces roasted over potatoes
+Pollo en mariposa al horno|INT|roast|aen||pollo abierto y aplanado al horno|spatchcocked chicken, roasted
+Caldo de huesos de pollo|INT|soup|aca|apa,acu|caldo largo de huacal y patas|long-simmered stock from frames and feet
+Pechuga a la parrilla|INT|grill|apf|afi|pechuga marinada a la parrilla|marinated breast on the grill
+Nuggets caseros|INT|fry|afi|apf,amd|trozos de pechuga apanados|breaded breast pieces
+Albóndigas de pollo|INT|grind|amd||albóndigas de pollo en salsa|chicken meatballs in sauce
+Hamburguesa de pollo|INT|grind|amd|amu|hamburguesa de pollo molido|ground-chicken burger
+Pollo relleno|INT|roll|aen|apf|pollo deshuesado y relleno|boned, stuffed chicken
+Brochetas de pollo y verduras|INT|skewer|apf|amu|pinchos de pechuga con pimentón y cebolla|breast skewers with peppers and onion
+Fajitas de pollo|INT|stirfry|apf|amu|tiras de pollo salteadas con pimentones|chicken strips sautéed with peppers
+Wrap de pollo|INT|grill|apf|amu|pollo asado en tortilla con verduras|grilled chicken in a tortilla with vegetables
+Pollo al curry|INT|braise|amu|api|curry suave de pollo|mild chicken curry
+Ensalada de pollo|INT|shred|ape|apf|pollo cocido con verduras frescas|poached chicken with fresh vegetables
+Alitas al horno|INT|roast|aal|aax|alitas al horno con especias|spiced oven wings
+Corazones a la plancha|INT|sear|aco||corazones salteados con ajo|hearts sautéed with garlic
+Caldo de pescuezo|INT|soup|acu|aca|caldo sencillo de pescuezo|simple neck broth

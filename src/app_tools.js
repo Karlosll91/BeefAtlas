@@ -85,15 +85,16 @@ function AtlasTools(A) {
       range = (same ? esc(tx(DONE_NOTE.r1)).replace('{a}', nm(a)) : esc(tx(DONE_NOTE.r)).replace('{a}', nm(a)).replace('{b}', nm(b))) + ` (${LV[a].t[0]}–${LV[b].t[1]} °C)`;
     }
     if (r.pork) range += '. ' + esc(tx(DONE_NOTE.pork)).replace(/\.$/, '');
+    if (r.chicken && r.r) range += '. ' + esc(tx(DONE_NOTE.chicken)).replace(/\.$/, '') + (r.dark ? '. ' + esc(tx(DONE_NOTE.dark)).replace(/\.$/, '') : '');
     if (r.r && r.slow) return { html: esc(tx(DONE_NOTE.both)).replace('{x}', range.charAt(0).toLowerCase() + range.slice(1)), lvl: r.r[0] };
     if (r.r) return { html: range + '.', lvl: r.r[0] };
-    const k = r.slow ? 'slow' : r.safe ? 'safe' : r.crisp ? 'crisp' : r.soft ? 'soft' : null;
+    const k = r.chicken && r.safe ? 'chicken' : r.slow ? 'slow' : r.safe ? 'safe' : r.crisp ? 'crisp' : r.soft ? 'soft' : null;
     return { html: k ? esc(tx(DONE_NOTE[k])) : '', lvl: null };
   }
 
   function rDone() {
     const s = S();
-    $('#toolbody').innerHTML = `<p class="note">${esc(s.dnHint)}</p>${st.sp === 'pork' ? `<p class="whybox">${esc(tx(DONENESS.porkNote))}</p>` : ''}
+    $('#toolbody').innerHTML = `<p class="note">${esc(s.dnHint)}</p>${st.sp === 'pork' ? `<p class="whybox">${esc(tx(DONENESS.porkNote))}</p>` : st.sp === 'chicken' ? `<p class="whybox">${esc(tx(DONENESS.chickenNote))}</p>` : ''}
       <div class="donebox"><div class="steakx" id="dnSteak" role="img"><i></i></div><div class="dnread" id="dnRead"></div></div>
       <input type="range" class="wide" id="temp" min="${DONENESS.min}" max="${DONENESS.max}" step="1" value="${st.temp}" aria-label="${esc(s.temp)}">
       <div class="chips" id="dnChips"></div>
