@@ -12,11 +12,14 @@ const Shop = (function () {
   // core temperature (°C) -> colour of the centre, width of the grey ring (0..1 of half the thickness)
   const DONE_STOPS = [[44, [122, 20, 32], 0.05], [48, [142, 24, 38], 0.07], [52, [176, 31, 44], 0.12], [56.5, [198, 58, 69], 0.18], [61, [210, 112, 122], 0.28], [66, [189, 141, 132], 0.45], [70, [154, 124, 108], 1], [77, [134, 112, 95], 1]];
   const PORK_STOPS = [[44, [214, 138, 146], 0.05], [55, [222, 150, 154], 0.1], [60, [228, 168, 166], 0.2], [63, [232, 190, 182], 0.32], [68, [232, 208, 196], 0.6], [72, [226, 214, 200], 1], [77, [218, 206, 190], 1]];
+  const HEN_STOPS = [[44, [232, 168, 158], 0.05], [55, [234, 180, 168], 0.1], [62, [236, 200, 188], 0.25], [67, [238, 218, 204], 0.5], [71, [240, 230, 216], 0.85], [74, [240, 233, 220], 1], [77, [236, 228, 214], 1]];
+  // per species: colour stops, the cooked ring, the crust and the fat (or skin) at the edge
+  const LOOK = { beef: [DONE_STOPS, [138, 111, 96], [59, 33, 20], [236, 214, 160]], pork: [PORK_STOPS, [222, 206, 190], [140, 86, 40], [244, 232, 214]], chicken: [HEN_STOPS, [240, 230, 214], [178, 112, 46], [238, 206, 150]] };
   function doneLook(t, sp) {
-    const S = sp === 'pork' ? PORK_STOPS : DONE_STOPS; t = clamp(t, S[0][0], S[S.length - 1][0]);
+    const [S, ring, crust, fat] = LOOK[sp] || LOOK.beef; t = clamp(t, S[0][0], S[S.length - 1][0]);
     let i = 0; while (i < S.length - 2 && t > S[i + 1][0]) i++;
     const a = S[i], b = S[i + 1], k = (t - a[0]) / (b[0] - a[0]);
-    return { core: [0, 1, 2].map((j) => Math.round(lerp(a[1][j], b[1][j], k))), band: lerp(a[2], b[2], k), ring: sp === 'pork' ? [222, 206, 190] : [138, 111, 96], crust: sp === 'pork' ? [140, 86, 40] : [59, 33, 20], fat: sp === 'pork' ? [244, 232, 214] : [236, 214, 160], wet: clamp((66 - t) / 18, 0, 1) };
+    return { core: [0, 1, 2].map((j) => Math.round(lerp(a[1][j], b[1][j], k))), band: lerp(a[2], b[2], k), ring, crust, fat, wet: clamp((66 - t) / 18, 0, 1) };
   }
 
   // ------------------------------------------------------------ canvas textures
@@ -466,7 +469,8 @@ const Shop = (function () {
     const pieces = {};            // name -> {group, hide, flesh, meta, off, cur}
     const animals = {};           // species -> group holding its pieces
     const ANIMAL = { beef: { prefix: 'cow.', cc: [-0.05, 0.98], ax: [-0.45, 0.65], at: [0.1, -0.005, 0], face: { marb: 0.1, marbScale: 60, seams: 1, seamScale: 5, ribs: 1 }, inner: {} },
-      pork: { prefix: 'pig.', cc: [-0.12, 0.80], ax: [-0.5, 0.6], at: [0.12, -0.005, 0], face: { meat: '#d58a8c', meat2: '#b96a70', fat: '#f6ece2', marb: 0.08, marbScale: 60, seams: 1, seamScale: 5, ribs: 0 }, inner: { meat: '#cf7b80', meat2: '#b6636a' } } };
+      pork: { prefix: 'pig.', cc: [-0.12, 0.80], ax: [-0.5, 0.6], at: [0.12, -0.005, 0], face: { meat: '#d58a8c', meat2: '#b96a70', fat: '#f6ece2', marb: 0.08, marbScale: 60, seams: 1, seamScale: 5, ribs: 0 }, inner: { meat: '#cf7b80', meat2: '#b6636a' } },
+      chicken: { prefix: 'hen.', cc: [0.02, 0.86], ax: [-0.3, 0.45], at: [0.05, -0.005, 0], face: { meat: '#e9b2a2', meat2: '#d5958a', fat: '#f1dcb6', marb: 0, seams: 1, seamScale: 6, ribs: 0, grain: 0.5 }, inner: { meat: '#f1bcab', meat2: '#e2a291' } } };
     const addAnimal = (pk, sp) => {
      const A = ANIMAL[sp], CC = A.cc;
      const cowIn = animals[sp] = new T.Group(); cowIn.position.fromArray(A.at); cowIn.visible = sp === S.sp; cow.add(cowIn);
@@ -494,7 +498,7 @@ const Shop = (function () {
       let mesh;
       if (kind === 'hide') { mesh = new T.Mesh(geo, new T.MeshStandardMaterial({ vertexColors: true, roughness: 0.8, metalness: 0, envMapIntensity: 0.4 })); p.hide = mesh; }
       else {
-        const o = m.internal ? (offal ? { meat: '#7a3a36', meat2: '#5b2623', marb: 0, gloss: 0.8, rough: 0.3, bone: 0 } : Object.assign({ marb: m.cut === 'lf' || sp === 'pork' ? 0.05 : 0.25, marbScale: 80, grain: 0.85, grainDir: m.cut === 'en' ? [0, 0, 1] : [1, 0, 0], bone: 0 }, A.inner))
+        const o = m.internal ? (offal ? { meat: '#7a3a36', meat2: '#5b2623', marb: 0, gloss: 0.8, rough: 0.3, bone: 0 } : Object.assign({ marb: m.cut === 'lf' || sp !== 'beef' ? 0.05 : 0.25, marbScale: 80, grain: 0.85, grainDir: m.cut === 'en' ? [0, 0, 1] : [1, 0, 0], bone: 0 }, A.inner))
           : A.face;
         mesh = new T.Mesh(geo, MeshLib.fleshMaterial(o)); p.flesh = mesh;
       }
@@ -507,7 +511,7 @@ const Shop = (function () {
      for (const n in pieces) if (pieces[n].sp === sp) A.lift = Math.max(A.lift, A.floorY - (pieces[n].minY + pieces[n].dir.y));
      // eyes
      const eye = (pc, x, y, z, r) => { if (pieces[pc]) for (const s of [1, -1]) { const e = new T.Mesh(new T.SphereGeometry(r, 14, 10), new T.MeshStandardMaterial({ color: 0x050505, roughness: 0.08 })); e.position.set(x, y, z * s); pieces[pc].group.add(e); } };
-     if (sp === 'beef') eye('ch', -1.212, 1.372, 0.112, 0.021); else eye('p_ca', -1.262, 0.962, 0.155, 0.02);
+     if (sp === 'beef') eye('ch', -1.212, 1.372, 0.112, 0.021); else if (sp === 'pork') eye('p_ca', -1.262, 0.962, 0.155, 0.02); else eye('a_cu', -0.528, 1.362, 0.082, 0.017);
     };
     addAnimal(pack, 'beef');
     const pieceOfCut = {};        // cut id -> [piece names]
@@ -562,12 +566,12 @@ const Shop = (function () {
     // ---------------- camera rig
     const rig = { target: V3(0, 1.2, -1.2), yaw: 0, pitch: 0.1, dist: 10, tT: V3(0, 1.2, -1.2), tYaw: 0, tPitch: 0.1, tDist: 10, zoom: 1, panX: 0 };
     let W = 1, H = 1, PANEL = 0;
-    const cowWorld = () => V3(COW.x + 0.05, S.sp === 'pork' ? 0.84 : 1.08, COW.z);
+    const cowWorld = () => V3(COW.x + 0.05, { pork: 0.84, chicken: 0.84 }[S.sp] || 1.08, COW.z);
     function viewPreset(v) {
       const vt = Math.tan(T.MathUtils.degToRad(camera.fov / 2));
       const effW = Math.max(120, W - PANEL), asp = effW / H;
       const fit = (wc, hc) => Math.max(wc / (2 * vt * asp), hc / (2 * vt));
-      if (v === 'cow') return { t: cowWorld(), yaw: 0.25, pitch: 0.12, dist: fit(3.9 + S.explodeNow * 2.2, (S.sp === 'pork' ? 2.1 : 2.5) + S.explodeNow * 1.2), yawLim: [-9, 9], pitchLim: [-0.05, 1.2] };
+      if (v === 'cow') return { t: cowWorld(), yaw: 0.25, pitch: 0.12, dist: fit(3.9 + S.explodeNow * 2.2, ({ pork: 2.1, chicken: 1.9 }[S.sp] || 2.5) + S.explodeNow * 1.2), yawLim: [-9, 9], pitchLim: [-0.05, 1.2] };
       if (v === 'case') { const cw = asp > 1.6 ? 4.2 : asp > 1.05 ? 2.5 : 1.5; return { t: V3(2.68 + rig.panX, 1.06, -1.2), yaw: 0, pitch: 0.86, dist: fit(cw, 1.05), yawLim: [-0.5, 0.5], pitchLim: [0.35, 1.25], pan: Math.max(0, (4.1 - cw) / 2 + 0.1) }; }
       if (v === 'block') { const bl = S.done ? 0.25 : Math.max(0.22, blockLen); return { t: V3(BLOCK.x - 0.04, BLOCK_TOP + 0.03, BLOCK.z), yaw: 0.3, pitch: 0.72, dist: fit(bl * 1.75, bl * 1.05), yawLim: [-9, 9], pitchLim: [0.12, 1.35] }; }
       const wide = asp > 1.45;
@@ -716,7 +720,7 @@ const Shop = (function () {
         const popK = p.pop * (0.05 + 0.1 * (1 - Math.min(1, e * 2)));
         const A = ANIMAL[p.sp], pk = popK * 0.45;
         p.group.position.set(p.dir.x * e + p.out.x * pk, Math.max(p.dir.y * e + p.out.y * pk, A.floorY - p.minY - A.lift * e), p.dir.z * e + p.out.z * pk);
-        const dimK = 1 - (p.sp === 'pork' ? 0.3 : 0.55) * p.dim;
+        const dimK = 1 - (p.sp === 'beef' ? 0.55 : p.sp === 'chicken' ? 0.25 : 0.3) * p.dim;
         if (p.hide) { p.hide.material.color.setRGB(dimK, dimK * (1 - 0.3 * p.glow), dimK * (1 - 0.78 * p.glow)); p.hide.material.emissive.copy(gold).multiplyScalar(0.16 * p.glow); }
         if (p.flesh) { const U = p.flesh.material.userData.U; U.uTint.value.setScalar(dimK); U.uGlow.value.copy(gold).multiplyScalar(0.3 * p.glow); }
       }

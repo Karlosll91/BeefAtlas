@@ -88,15 +88,23 @@ SEEDS = {
 IDS = list(SEEDS)
 
 
-def seed_dist(X, Y, seeds=None):
-    """(n_ids, ...) biased distances to each seed set."""
+def seg3(X, Y, Z, a, b):
+    """3D distance from points to segment a-b."""
+    a = np.asarray(a, float); b = np.asarray(b, float); e = b - a
+    t = np.clip(((X - a[0]) * e[0] + (Y - a[1]) * e[1] + (Z - a[2]) * e[2]) / (e @ e + 1e-12), 0, 1)
+    return np.sqrt((X - a[0] - t * e[0]) ** 2 + (Y - a[1] - t * e[1]) ** 2 + (Z - a[2] - t * e[2]) ** 2)
+
+
+def seed_dist(X, Y, seeds=None, Z=None):
+    """(n_ids, ...) biased distances to each seed set. Segments are side-view (x,y) pairs,
+    or (x,y,z) triples when Z is given (for animals whose parts sit side by side, like a bird's wings)."""
     seeds = SEEDS if seeds is None else seeds
     out = []
     for k in seeds:
         s = seeds[k]
         d = None
         for a, b in s['segs']:
-            dd = seg2(X, Y, a, b)
+            dd = seg3(X, Y, Z, a, b) if len(a) == 3 else seg2(X, Y, a, b)
             d = dd if d is None else np.minimum(d, dd)
         out.append(d - s.get('bias', 0.0))
     return np.stack(out, 0)
@@ -238,12 +246,17 @@ def build_pieces(pack, h=0.016, gap=0.006, log=print, spec=None):
     A = lambda k: getattr(spec, k) if spec is not None else G_[k]
     body, BBOX, SEEDS, INTERNAL, bones, hide_color, rim, SIDED, PREFIX = (A(k) for k in ('body', 'BBOX', 'SEEDS', 'INTERNAL', 'bones', 'hide_color', 'rim', 'SIDED', 'PREFIX'))
     IDS = list(SEEDS)
-    seed_dist = lambda X, Y: G_['seed_dist'](X, Y, SEEDS)
+    three = getattr(spec, 'SEED3', False)
+    seed_dist = lambda X, Y, Z=None: G_['seed_dist'](X, Y, SEEDS, Z if three else None)
     xs, ys, zs = grid_points(*BBOX, h)
     lo = np.array([xs[0], ys[0], zs[0]], F)
     B = eval_grid(body, xs, ys, zs)
-    X2, Y2 = np.meshgrid(xs, ys, indexing='ij')
-    D2 = seed_dist(X2, Y2)                              # (nid, nx, ny)
+    if three:                                           # (nid, nx, ny, nz)
+        X3, Y3, Z3 = np.meshgrid(xs, ys, zs, indexing='ij')
+        D2 = seed_dist(X3, Y3, Z3).astype(F)
+    else:                                               # (nid, nx, ny, 1): same in every z slice
+        X2, Y2 = np.meshgrid(xs, ys, indexing='ij')
+        D2 = seed_dist(X2, Y2)[..., None]
     srt = np.sort(D2, 0)
     Zg = zs[None, None, :]
     ints = []
@@ -270,7 +283,7 @@ def build_pieces(pack, h=0.016, gap=0.006, log=print, spec=None):
     HN = normalize(grad(body, HV))
     Hao = sdf_ao(body, HV, HN, strength=0.9)
     Hcol = (hide_color(HV) ** 2.2) * (0.5 + 0.5 * Hao)[:, None]
-    HD = seed_dist(HV[:, 0], HV[:, 1])
+    HD = seed_dist(HV[:, 0], HV[:, 1], HV[:, 2])
     Hsrt = np.sort(HD, 0)
     log('grid %s, hide mesh %d verts, %.1fs' % (B.shape, len(HV), time.time() - t0))
 
@@ -282,14 +295,14 @@ def build_pieces(pack, h=0.016, gap=0.006, log=print, spec=None):
         hother = np.where(Hsrt[0] == HD[i], Hsrt[1], Hsrt[0])
         hs = ((HD[i] - hother) / 2 + gap / 2).astype(F)
         for s in (SIDES if k in SIDED else (0,)):
-            G = np.maximum(part2[:, :, None], carve_vol)
+            G = np.maximum(part2, carve_vol)
             hsv = hs
             if s:
                 G = np.maximum(G, -s * Zg + gap / 2)
                 hsv = np.maximum(hs, -s * HV[:, 2] + gap / 2)
 
             def g(P, i=i, s=s):
-                D = seed_dist(P[:, 0], P[:, 1])
+                D = seed_dist(P[:, 0], P[:, 1], P[:, 2])
                 di_ = D[i].copy(); D[i] = 1e9
                 v = (di_ - D.min(0)) / 2 + gap / 2
                 v = np.maximum(v, carve(P))

@@ -52,7 +52,7 @@ console.log('cuisines', Object.keys(byCC).length, JSON.stringify(Object.entries(
   for (const m in METHODS) { if (!x.PORTION.yield[m]) e2.push('yield ' + m); const o = x.PT.methods[m]; if (!o || !o.n || !o.v || !o.need || !o.ask) e2.push('pt method ' + m);
     for (const l of ['es', 'pt', 'en', 'fr', 'it']) if (!x.PHRASES.method[m] || !x.PHRASES.method[m][l] || !x.PHRASES.req[m][l]) e2.push('phrase ' + m + ' ' + l); }
   const gid = new Set();
-  for (const g of x.GLOSSARY) { tri(g.t, g.id); tri(g.aka, g.id); tri(g.d, g.id); if (gid.has(g.id)) e2.push('dup term ' + g.id); gid.add(g.id); if (!x.GLOSS_GROUPS[g.g]) e2.push('group ' + g.id); if (g.cut && !ids.has(g.cut) && !/^p[a-z]{2}$/.test(g.cut)) e2.push('term cut ' + g.id); }
+  for (const g of x.GLOSSARY) { tri(g.t, g.id); tri(g.aka, g.id); tri(g.d, g.id); if (gid.has(g.id)) e2.push('dup term ' + g.id); gid.add(g.id); if (!x.GLOSS_GROUPS[g.g]) e2.push('group ' + g.id); if (g.cut && !ids.has(g.cut) && !/^[pa][a-z]{2}$/.test(g.cut)) e2.push('term cut ' + g.id); }
   console.log('extra: glossary', x.GLOSSARY.length, 'errors', e2.length); console.log(e2.join('\n'));
 }
 
@@ -91,4 +91,42 @@ console.log('cuisines', Object.keys(byCC).length, JSON.stringify(Object.entries(
   for (const c of x.PORK) if (!used[c.id]) e3.push('no dish for ' + c.id);
   for (const k in x.SPECIES) if (k === 'pork' && !fs.readFileSync('src/dishes_pork.txt', 'utf8').includes('\n' + x.SPECIES[k].dish + '|')) e3.push('species dish ' + k);
   console.log('pork: cuts', x.PORK.length, 'dishes', np, 'errors', e3.length); console.log(e3.join('\n'));
+}
+
+// ---- chicken: cuts, names, dishes
+{
+  const x = {}, e4 = [];
+  new Function('x', src + fs.readFileSync('src/data_extra.js', 'utf8') + fs.readFileSync('src/data_pt.js', 'utf8') + fs.readFileSync('src/data_pork.js', 'utf8') + fs.readFileSync('src/data_chicken.js', 'utf8') + '\nObject.assign(x,{CHICKEN,SPECIES,DONE_REC,CUTS,METHODS,ZONES,PT});')(x);
+  const cid = new Set(x.CHICKEN.map((c) => c.id));
+  if (cid.size !== x.CHICKEN.length) e4.push('dup chicken ids');
+  if (new Set(x.CUTS.map((c) => c.id)).size !== x.CUTS.length) e4.push('id clash across species');
+  for (const c of x.CHICKEN) {
+    for (const k of COUNTRIES) if (!c.names[k.id] || !c.names[k.id][0]) e4.push('name missing ' + c.id + ' ' + k.id);
+    for (const f of ['d', 'tip', 'cook']) if (!c[f] || c[f].length !== 3 || c[f].some((t) => !t)) e4.push('text ' + c.id + ' ' + f);
+    for (const m in c.m) if (!x.METHODS[m]) e4.push('bad method ' + c.id + ' ' + m);
+    for (const m in (c.why || {})) { if (!c.m[m]) e4.push('why without m ' + c.id + ' ' + m); if (c.why[m].length !== 3) e4.push('why triple ' + c.id + ' ' + m); }
+    for (const f of ['t', 'f', 'c', 'v']) if (!(c[f] >= 1 && c[f] <= 5)) e4.push('prop ' + c.id + ' ' + f);
+    if (!(c.price >= 1 && c.price <= 4)) e4.push('price ' + c.id);
+    if (!x.ZONES[c.zone] || !x.PT.zones[c.zone]) e4.push('zone ' + c.id);
+    if (!x.DONE_REC[c.id]) e4.push('no doneness rule ' + c.id);
+  }
+  if (!x.SPECIES.chicken || !x.CUTS.some((c) => c.id === x.SPECIES.chicken.first)) e4.push('species first chicken');
+  let nc = 0; const used = {};
+  const txt = fs.readFileSync('src/dishes_chicken.txt', 'utf8');
+  for (const l of txt.split('\n')) {
+    if (!l.trim() || l[0] === '#') continue; nc++;
+    const f = l.split('|');
+    if (f.length !== 7) { e4.push('fields(' + f.length + ') ' + l); continue; }
+    if (!ccs.has(f[1])) e4.push('cc ' + l);
+    if (!x.METHODS[f[2]]) e4.push('method ' + l);
+    if (!cid.has(f[3])) e4.push('best ' + l);
+    for (const a of (f[4] ? f[4].split(',') : [])) { if (!cid.has(a)) e4.push('alt ' + l); if (a === f[3]) e4.push('alt=best ' + l); }
+    if (!f[5] || !f[6]) e4.push('gloss ' + l);
+    const key = f[0].toLowerCase(); if (seen.has(key)) e4.push('dup dish ' + f[0]); seen.set(key, 1);
+    used[f[3]] = (used[f[3]] || 0) + 1;
+    const cut = x.CHICKEN.find((c) => c.id === f[3]); if (cut && !cut.m[f[2]]) e4.push('best cut lacks method: ' + f[0] + ' ' + f[3] + ' ' + f[2]);
+  }
+  for (const c of x.CHICKEN) if (!used[c.id]) e4.push('no dish for ' + c.id);
+  if (!txt.includes('\n' + x.SPECIES.chicken.dish + '|')) e4.push('species dish chicken');
+  console.log('chicken: cuts', x.CHICKEN.length, 'dishes', nc, 'errors', e4.length); console.log(e4.join('\n'));
 }
